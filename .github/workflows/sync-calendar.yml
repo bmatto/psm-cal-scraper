@@ -2,9 +2,21 @@ name: Sync Portsmouth Calendar
 
 on:
   schedule:
-    # Run daily at 6 AM EST (11 AM UTC)
-    - cron: '0 11 * * *'
+    # Daily, about 6 AM Eastern. Off the top of the hour, when GitHub's
+    # scheduled runs are delayed or dropped the most.
+    - cron: '23 10 * * *'
   workflow_dispatch: # Allow manual trigger
+
+# contents: write lets the run commit data/meetings.json back to the repo.
+# Those commits are also what keeps GitHub from disabling this schedule:
+# scheduled workflows in public repos are turned off after 60 days with no
+# repository activity.
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-calendar
+  cancel-in-progress: false
 
 jobs:
   sync:
@@ -35,6 +47,27 @@ jobs:
         env:
           GOOGLE_CALENDAR_ID: ${{ secrets.GOOGLE_CALENDAR_ID }}
         run: npm run sync 2>&1 | tee sync.log
+
+      # Runs even if the Google sync failed: the JSON feed only needs the scrape.
+      - name: Commit meetings feed
+        if: always() && hashFiles('data/meetings.json') != ''
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/meetings.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update meetings feed'
+          else
+            # Nothing changed. If the repo has had no commit for 45 days,
+            # commit a heartbeat so the 60-day rule never disables the schedule.
+            last=$(git log -1 --format=%ct)
+            if [ $(( $(date +%s) - last )) -gt $(( 45 * 86400 )) ]; then
+              date -u +%FT%TZ > data/heartbeat.txt
+              git add data/heartbeat.txt
+              git commit -m 'Keep scheduled sync active (heartbeat)'
+            fi
+          fi
+          git push
 
       - name: Upload sync log
         if: always()
