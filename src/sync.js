@@ -1,6 +1,7 @@
 import dotenv from 'dotenv';
 import { scrapeMeetings, formatMeeting } from './scraper.js';
 import { syncMeetingsToCalendar } from './calendar-sync.js';
+import { exportMeetings } from './export.js';
 
 dotenv.config();
 
@@ -25,6 +26,10 @@ async function main() {
     const formattedMeetings = rawMeetings.map(formatMeeting);
 
     console.log(`✅ Formatted ${formattedMeetings.length} meetings`);
+
+    // Written before the Google sync so the JSON feed stays current even if
+    // the Google token has expired.
+    await exportMeetings(rawMeetings, formattedMeetings);
 
     // Step 3: Sync to Google Calendar
     console.log('\n3️⃣  Syncing to Google Calendar...\n');

@@ -118,7 +118,21 @@ npm test
 
 Scrapes and displays meetings without syncing to Google Calendar.
 
+## JSON feed
+
+Each sync also writes `data/meetings.json` (upcoming meetings: title, start/end
+in UTC ISO, the city's time text, location, board badge, details URL). The
+GitHub Action commits it when it changes, so it is readable at
+`https://raw.githubusercontent.com/bmatto/psm-cal-scraper/main/data/meetings.json`.
+portsmouth.byronmatto.com builds its City calendar page from it.
+
 ## Automation
+
+### GitHub Actions and the 60-day rule
+
+GitHub turns off scheduled workflows in public repos after 60 days with no
+repository activity. The workflow's feed commits count as activity; if the
+feed hasn't changed for 45 days it commits `data/heartbeat.txt` instead.
 
 ### Using Cron (Mac/Linux)
 
