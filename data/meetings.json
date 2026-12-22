@@ -2,24 +2,6 @@
   "source": "https://www.portsmouthnh.gov/city-municipal-meetings-calendar",
   "meetings": [
     {
-      "title": "City Council - Anticipated Non-Public",
-      "start": "2026-12-21T23:30:00.000Z",
-      "end": "2026-12-22T01:30:00.000Z",
-      "timeText": "6:30 PM",
-      "location": "Conference Room A, Municipal Complex, 1 Junkins Avenue, Portsmouth NH 03801",
-      "board": "CC",
-      "url": "https://www.portsmouthnh.gov/citycouncil/events/city-council-anticipated-non-public-0"
-    },
-    {
-      "title": "City Council Meeting",
-      "start": "2026-12-22T00:00:00.000Z",
-      "end": "2026-12-22T02:00:00.000Z",
-      "timeText": "7:00 PM",
-      "location": "Eileen Dondero Foley City Council Chambers/Public Participation may be in person or via Zoom",
-      "board": "CC",
-      "url": "https://www.portsmouthnh.gov/citycouncil/events/city-council-meeting-159"
-    },
-    {
       "title": "Zoning Board of Adjustment",
       "start": "2026-12-23T00:00:00.000Z",
       "end": "2026-12-23T02:00:00.000Z",
@@ -210,9 +192,9 @@
     },
     {
       "title": "Police Commission Public Hearing on Proposed Budget",
-      "start": "2027-01-20T21:00:00.000Z",
-      "end": "2027-01-20T23:00:00.000Z",
-      "timeText": "4:00 PM",
+      "start": "2027-01-20T21:30:00.000Z",
+      "end": "2027-01-20T23:30:00.000Z",
+      "timeText": "4:30 PM",
       "location": "Conference Room A, City Hall",
       "board": "PD",
       "url": "https://www.portsmouthnh.gov/police/events/police-commission-public-hearing-proposed-budget"
@@ -261,6 +243,15 @@
       "location": "Conference Room A, Municipal Building, One Junkins Avenue, Portsmouth, NH 03801",
       "board": "COP",
       "url": "https://www.portsmouthnh.gov/city/events/trustees-trust-funds-30"
+    },
+    {
+      "title": "Sustainability Committee",
+      "start": "2027-01-28T23:30:00.000Z",
+      "end": "2027-01-29T01:30:00.000Z",
+      "timeText": "6:30 PM",
+      "location": "Conference Room A, Municipal Complex, One Junkins Avenue, Portsmouth, NH 03801",
+      "board": "COP",
+      "url": "https://www.portsmouthnh.gov/city/events/sustainability-committee"
     },
     {
       "title": "School Board- Community Engagement Committee Meeting",
@@ -434,6 +425,24 @@
       "url": "https://www.portsmouthnh.gov/city/events/planning-board-0"
     },
     {
+      "title": "Sustainability Committee",
+      "start": "2027-02-25T23:30:00.000Z",
+      "end": "2027-02-26T01:30:00.000Z",
+      "timeText": "6:30 PM",
+      "location": "Conference Room A, Municipal Complex, One Junkins Avenue, Portsmouth, NH 03801",
+      "board": "COP",
+      "url": "https://www.portsmouthnh.gov/city/events/sustainability-committee-0"
+    },
+    {
+      "title": "Sustainability Committee",
+      "start": "2027-02-25T23:30:00.000Z",
+      "end": "2027-02-26T01:30:00.000Z",
+      "timeText": "6:30 PM",
+      "location": "Conference Room A, Municipal Complex, One Junkins Avenue, Portsmouth, NH 03801",
+      "board": "COP",
+      "url": "https://www.portsmouthnh.gov/city/events/sustainability-committee-0"
+    },
+    {
       "title": "School Board- Community Engagement Committee Meeting",
       "start": "2027-03-01T16:00:00.000Z",
       "end": "2027-03-01T18:00:00.000Z",
@@ -578,6 +587,15 @@
       "url": "https://www.portsmouthnh.gov/city/events/trustees-trust-funds-32"
     },
     {
+      "title": "Planning Board",
+      "start": "2027-03-18T22:00:00.000Z",
+      "end": "2027-03-19T00:00:00.000Z",
+      "timeText": "6:00 PM",
+      "location": "Eileen Dondero Foley City Council Chambers, One Junkins Avenue, Portsmouth, NH 03801",
+      "board": "COP",
+      "url": "https://www.portsmouthnh.gov/city/events/planning-board-1"
+    },
+    {
       "title": "School Board Meeting",
       "start": "2027-03-23T23:00:00.000Z",
       "end": "2027-03-24T01:00:00.000Z",
@@ -585,6 +603,15 @@
       "location": null,
       "board": "SD",
       "url": "https://www.portsmouthnh.gov/school/events/school-board-meeting-184"
+    },
+    {
+      "title": "Sustainability Committee",
+      "start": "2027-03-25T22:30:00.000Z",
+      "end": "2027-03-26T00:30:00.000Z",
+      "timeText": "6:30 PM",
+      "location": "Conference Room A, Municipal Complex, One Junkins Avenue, Portsmouth, NH 03801",
+      "board": "COP",
+      "url": "https://www.portsmouthnh.gov/city/events/sustainability-committee-1"
     },
     {
       "title": "School Board- Community Engagement Committee Meeting",
@@ -677,6 +704,15 @@
       "url": "https://www.portsmouthnh.gov/city/events/conservation-commission-5"
     },
     {
+      "title": "Planning Board",
+      "start": "2027-04-15T22:00:00.000Z",
+      "end": "2027-04-16T00:00:00.000Z",
+      "timeText": "6:00 PM",
+      "location": "Eileen Dondero Foley City Council Chambers, One Junkins Avenue, Portsmouth, NH 03801",
+      "board": "COP",
+      "url": "https://www.portsmouthnh.gov/city/events/planning-board-2"
+    },
+    {
       "title": "City Council Meeting",
       "start": "2027-04-19T23:00:00.000Z",
       "end": "2027-04-20T01:00:00.000Z",
@@ -711,6 +747,15 @@
       "location": "Conference Room A, Municipal Building, One Junkins Avenue, Portsmouth, NH 03801",
       "board": "COP",
       "url": "https://www.portsmouthnh.gov/city/events/trustees-trust-funds-33"
+    },
+    {
+      "title": "Sustainability Committee",
+      "start": "2027-04-22T22:30:00.000Z",
+      "end": "2027-04-23T00:30:00.000Z",
+      "timeText": "6:30 PM",
+      "location": "Conference Room A, Municipal Complex, One Junkins Avenue, Portsmouth, NH 03801",
+      "board": "COP",
+      "url": "https://www.portsmouthnh.gov/city/events/sustainability-committee-2"
     },
     {
       "title": "School Board- Community Engagement Committee Meeting",
@@ -857,6 +902,15 @@
       "url": "https://www.portsmouthnh.gov/school/events/school-board-safety-well-being-and-belonging-committee-2"
     },
     {
+      "title": "Planning Board",
+      "start": "2027-05-20T22:00:00.000Z",
+      "end": "2027-05-21T00:00:00.000Z",
+      "timeText": "6:00 PM",
+      "location": "Eileen Dondero Foley City Council Chambers, One Junkins Avenue, Portsmouth, NH 03801",
+      "board": "COP",
+      "url": "https://www.portsmouthnh.gov/city/events/planning-board-3"
+    },
+    {
       "title": "City Council Meeting",
       "start": "2027-05-24T23:00:00.000Z",
       "end": "2027-05-25T01:00:00.000Z",
@@ -882,6 +936,15 @@
       "location": "Eileen Dondero Foley City Council Chambers/Public Participation may be in person or via Zoom",
       "board": "CC",
       "url": "https://www.portsmouthnh.gov/citycouncil/events/city-council-budget-review-work-session"
+    },
+    {
+      "title": "Sustainability Committee",
+      "start": "2027-05-27T22:30:00.000Z",
+      "end": "2027-05-28T00:30:00.000Z",
+      "timeText": "6:30 PM",
+      "location": "Conference Room A, Municipal Complex, One Junkins Avenue, Portsmouth, NH 03801",
+      "board": "COP",
+      "url": "https://www.portsmouthnh.gov/city/events/sustainability-committee-3"
     },
     {
       "title": "Technical Advisory Committee",
@@ -983,6 +1046,15 @@
       "url": "https://www.portsmouthnh.gov/city/events/zoning-board-adjustment-8"
     },
     {
+      "title": "Planning Board",
+      "start": "2027-06-17T22:00:00.000Z",
+      "end": "2027-06-18T00:00:00.000Z",
+      "timeText": "6:00 PM",
+      "location": "Eileen Dondero Foley City Council Chambers, One Junkins Avenue, Portsmouth, NH 03801",
+      "board": "COP",
+      "url": "https://www.portsmouthnh.gov/city/events/planning-board-4"
+    },
+    {
       "title": "City Council Meeting",
       "start": "2027-06-21T23:00:00.000Z",
       "end": "2027-06-22T01:00:00.000Z",
@@ -990,6 +1062,15 @@
       "location": "Eileen Dondero Foley City Council Chambers, 1 Junkins Avenue, Portsmouth NH, 038301/Public Participation may be in person or via Zoom",
       "board": "CC",
       "url": "https://www.portsmouthnh.gov/citycouncil/events/city-council-meeting-169"
+    },
+    {
+      "title": "Sustainability Committee",
+      "start": "2027-06-24T22:30:00.000Z",
+      "end": "2027-06-25T00:30:00.000Z",
+      "timeText": "6:30 PM",
+      "location": "Conference Room A, Municipal Complex, One Junkins Avenue, Portsmouth, NH 03801",
+      "board": "COP",
+      "url": "https://www.portsmouthnh.gov/city/events/sustainability-committee-4"
     },
     {
       "title": "Technical Advisory Committee",
@@ -1046,6 +1127,15 @@
       "url": "https://www.portsmouthnh.gov/city/events/conservation-commission-8"
     },
     {
+      "title": "Planning Board",
+      "start": "2027-07-15T22:00:00.000Z",
+      "end": "2027-07-16T00:00:00.000Z",
+      "timeText": "6:00 PM",
+      "location": "Eileen Dondero Foley City Council Chambers, One Junkins Avenue, Portsmouth, NH 03801",
+      "board": "COP",
+      "url": "https://www.portsmouthnh.gov/city/events/planning-board-5"
+    },
+    {
       "title": "Police Commission Meeting",
       "start": "2027-07-20T21:30:00.000Z",
       "end": "2027-07-20T23:30:00.000Z",
@@ -1062,6 +1152,15 @@
       "location": "Eileen Dondero Foley Council Chambers, Municipal Complex, 1 Junkins Avenue, Portsmouth NH 03801",
       "board": "COP",
       "url": "https://www.portsmouthnh.gov/city/events/zoning-board-adjustment-9"
+    },
+    {
+      "title": "Sustainability Committee",
+      "start": "2027-07-22T22:30:00.000Z",
+      "end": "2027-07-23T00:30:00.000Z",
+      "timeText": "6:30 PM",
+      "location": "Conference Room A, Municipal Complex, One Junkins Avenue, Portsmouth, NH 03801",
+      "board": "COP",
+      "url": "https://www.portsmouthnh.gov/city/events/sustainability-committee-5"
     },
     {
       "title": "City Council Meeting",
@@ -1136,6 +1235,24 @@
       "url": "https://www.portsmouthnh.gov/city/events/zoning-board-adjustment-10"
     },
     {
+      "title": "Planning Board",
+      "start": "2027-08-19T22:00:00.000Z",
+      "end": "2027-08-20T00:00:00.000Z",
+      "timeText": "6:00 PM",
+      "location": "Eileen Dondero Foley City Council Chambers, One Junkins Avenue, Portsmouth, NH 03801",
+      "board": "COP",
+      "url": "https://www.portsmouthnh.gov/city/events/planning-board-6"
+    },
+    {
+      "title": "Sustainability Committee",
+      "start": "2027-08-26T22:30:00.000Z",
+      "end": "2027-08-27T00:30:00.000Z",
+      "timeText": "6:30 PM",
+      "location": "Conference Room A, Municipal Complex, One Junkins Avenue, Portsmouth, NH 03801",
+      "board": "COP",
+      "url": "https://www.portsmouthnh.gov/city/events/sustainability-committee-6"
+    },
+    {
       "title": "Historic District Commission",
       "start": "2027-09-01T22:30:00.000Z",
       "end": "2027-09-02T00:30:00.000Z",
@@ -1190,6 +1307,15 @@
       "url": "https://www.portsmouthnh.gov/city/events/technical-advisory-committee-work-session-7"
     },
     {
+      "title": "Planning Board",
+      "start": "2027-09-16T22:00:00.000Z",
+      "end": "2027-09-17T00:00:00.000Z",
+      "timeText": "6:00 PM",
+      "location": "Eileen Dondero Foley City Council Chambers, One Junkins Avenue, Portsmouth, NH 03801",
+      "board": "COP",
+      "url": "https://www.portsmouthnh.gov/city/events/planning-board-7"
+    },
+    {
       "title": "Police Commission Meeting",
       "start": "2027-09-21T21:30:00.000Z",
       "end": "2027-09-21T23:30:00.000Z",
@@ -1206,6 +1332,15 @@
       "location": "Eileen Dondero Foley Council Chambers, Municipal Complex, 1 Junkins Avenue, Portsmouth NH 03801",
       "board": "COP",
       "url": "https://www.portsmouthnh.gov/city/events/zoning-board-adjustment-11"
+    },
+    {
+      "title": "Sustainability Committee",
+      "start": "2027-09-23T22:30:00.000Z",
+      "end": "2027-09-24T00:30:00.000Z",
+      "timeText": "6:30 PM",
+      "location": "Conference Room A, Municipal Complex, One Junkins Avenue, Portsmouth, NH 03801",
+      "board": "COP",
+      "url": "https://www.portsmouthnh.gov/city/events/sustainability-committee-7"
     },
     {
       "title": "City Council Meeting",
@@ -1298,6 +1433,24 @@
       "url": "https://www.portsmouthnh.gov/city/events/zoning-board-adjustment-12"
     },
     {
+      "title": "Planning Board",
+      "start": "2027-10-21T22:00:00.000Z",
+      "end": "2027-10-22T00:00:00.000Z",
+      "timeText": "6:00 PM",
+      "location": "Eileen Dondero Foley City Council Chambers, One Junkins Avenue, Portsmouth, NH 03801",
+      "board": "COP",
+      "url": "https://www.portsmouthnh.gov/city/events/planning-board-8"
+    },
+    {
+      "title": "Sustainability Committee",
+      "start": "2027-10-28T22:30:00.000Z",
+      "end": "2027-10-29T00:30:00.000Z",
+      "timeText": "6:30 PM",
+      "location": "Conference Room A, Municipal Complex, One Junkins Avenue, Portsmouth, NH 03801",
+      "board": "COP",
+      "url": "https://www.portsmouthnh.gov/city/events/sustainability-committee-8"
+    },
+    {
       "title": "Technical Advisory Committee",
       "start": "2027-11-02T18:00:00.000Z",
       "end": "2027-11-02T20:00:00.000Z",
@@ -1388,6 +1541,15 @@
       "url": "https://www.portsmouthnh.gov/citycouncil/events/city-council-meeting-planning-board-recommendation-cip"
     },
     {
+      "title": "Sustainability Committee",
+      "start": "2027-11-18T23:30:00.000Z",
+      "end": "2027-11-19T01:30:00.000Z",
+      "timeText": "6:30 PM",
+      "location": "Conference Room A, Municipal Complex, One Junkins Avenue, Portsmouth, NH 03801",
+      "board": "COP",
+      "url": "https://www.portsmouthnh.gov/city/events/sustainability-committee-9"
+    },
+    {
       "title": "City Council Meeting - CIP Joint Public Hearing with the Planning Board",
       "start": "2027-11-19T00:00:00.000Z",
       "end": "2027-11-19T02:00:00.000Z",
@@ -1451,6 +1613,15 @@
       "url": "https://www.portsmouthnh.gov/city/events/technical-advisory-committee-work-session-10"
     },
     {
+      "title": "Planning Board",
+      "start": "2027-12-16T23:00:00.000Z",
+      "end": "2027-12-17T01:00:00.000Z",
+      "timeText": "6:00 PM",
+      "location": "Eileen Dondero Foley City Council Chambers, One Junkins Avenue, Portsmouth, NH 03801",
+      "board": "COP",
+      "url": "https://www.portsmouthnh.gov/city/events/planning-board-9"
+    },
+    {
       "title": "Police Commission Meeting",
       "start": "2027-12-21T22:30:00.000Z",
       "end": "2027-12-22T00:30:00.000Z",
@@ -1467,6 +1638,15 @@
       "location": "Eileen Dondero Foley Council Chambers, Municipal Complex, 1 Junkins Avenue, Portsmouth NH 03801",
       "board": "COP",
       "url": "https://www.portsmouthnh.gov/city/events/zoning-board-adjustment-14"
+    },
+    {
+      "title": "Sustainability Committee",
+      "start": "2027-12-23T23:30:00.000Z",
+      "end": "2027-12-24T01:30:00.000Z",
+      "timeText": "6:30 PM",
+      "location": "Conference Room A, Municipal Complex, One Junkins Avenue, Portsmouth, NH 03801",
+      "board": "COP",
+      "url": "https://www.portsmouthnh.gov/city/events/sustainability-committee-10"
     }
   ]
 }
