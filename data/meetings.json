@@ -2,24 +2,6 @@
   "source": "https://www.portsmouthnh.gov/city-municipal-meetings-calendar",
   "meetings": [
     {
-      "title": "Zoning Board of Adjustment",
-      "start": "2026-12-23T00:00:00.000Z",
-      "end": "2026-12-23T02:00:00.000Z",
-      "timeText": "7:00 PM",
-      "location": "Eileen Dondero Foley Council Chambers, Municipal Complex, 1 Junkins Avenue, Portsmouth NH 03801",
-      "board": "COP",
-      "url": "https://www.portsmouthnh.gov/city/events/zoning-board-adjustment-2"
-    },
-    {
-      "title": "Seacoast Shuttle Loop & Transit Working Group",
-      "start": "2027-01-04T20:30:00.000Z",
-      "end": "2027-01-04T22:30:00.000Z",
-      "timeText": "3:30 PM",
-      "location": "Conference Room A, Municipal Complex, 1 Junkins Avenue, Portsmouth NH 03801",
-      "board": "COP",
-      "url": "https://www.portsmouthnh.gov/city/events/seacoast-shuttle-loop-transit-working-group-1"
-    },
-    {
       "title": "City Council Meeting",
       "start": "2027-01-05T00:00:00.000Z",
       "end": "2027-01-05T02:00:00.000Z",
@@ -74,13 +56,13 @@
       "url": "https://www.portsmouthnh.gov/city/events/portsmouth-energy-advisory-committee-meeting-36"
     },
     {
-      "title": "Parking and Traffic Safety & South Street Sidewalk Public Meeting",
-      "start": "2027-01-07T23:00:00.000Z",
-      "end": "2027-01-08T01:00:00.000Z",
-      "timeText": "6:00 PM",
+      "title": "Parking and Traffic Safety Committee",
+      "start": "2027-01-07T14:00:00.000Z",
+      "end": "2027-01-07T16:00:00.000Z",
+      "timeText": "9:00 AM",
       "location": "Conference Room A",
       "board": "COP",
-      "url": "https://www.portsmouthnh.gov/city/events/parking-and-traffic-safety-south-street-sidewalk-public-meeting"
+      "url": "https://www.portsmouthnh.gov/city/events/parking-and-traffic-safety-committee-16"
     },
     {
       "title": "School Board- Facilities Committee",
@@ -99,6 +81,15 @@
       "location": "School Department Conference Room, City Hall",
       "board": "SD",
       "url": "https://www.portsmouthnh.gov/school/events/school-board-community-engagement-committee-meeting-4"
+    },
+    {
+      "title": "Seacoast Shuttle Loop & Transit Working Group",
+      "start": "2027-01-11T20:30:00.000Z",
+      "end": "2027-01-11T22:30:00.000Z",
+      "timeText": "3:30 PM",
+      "location": "Conference Room A, Municipal Complex, 1 Junkins Avenue, Portsmouth NH 03801",
+      "board": "COP",
+      "url": "https://www.portsmouthnh.gov/city/events/seacoast-shuttle-loop-transit-working-group-1"
     },
     {
       "title": "Technical Advisory Committee - Work Session",
